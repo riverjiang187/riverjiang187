@@ -1,9 +1,9 @@
-- 👋 Hi, I’m riverjiang187
-- 👀 I’m interested in cello, sailing, and math.
-- 🌱 I’m currently learning a lot of things
-- 📫 How to reach me: ?
+- 👋 Hi, I’m River!
+- 👀 I’m interested in cello, sailing.
+- 🌱 I’m currently learning many things.
+- 📫 How to reach me: riverjiang0124@gmail.com
 - 😄 Pronouns: ?
-- ⚡ Fun fact: ?
+- ⚡ Fun fact: ok.
 
 <!---
 riverjiang187/riverjiang187 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
